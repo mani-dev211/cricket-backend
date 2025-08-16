@@ -16,7 +16,7 @@ public class Contact {
     @Column(name = "id")
     private Long id;
 
-    @Column(name = "name")
+    @Column(name = "names")
     private String name;
 
     @Column(name = "email")
